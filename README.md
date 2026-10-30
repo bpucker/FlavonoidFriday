@@ -1082,12 +1082,13 @@ A new study by [Wolff et al., 2026](https://doi.org/10.64898/2026.05.05.723051) 
 
 <img alt="Almost 200 Years of Anthocyanin Research and Still Mysteries to Solve" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bjzck6puj4zafmxm4it6yr6w/bafkreiepez4t3kfv6nsmxnw5443opqxmxyottf6wbnujcqiu2hus7ipgeq" width="400">
 
-
 Anthocyanins are a well-studied subclass of flavonoids that contribute to the red, purple, and blue colours of plants. Although almost 200 years of research have greatly advanced our understanding of anthocyanin biosynthesis, important questions about the pathway remain unanswered. [Choudhary et al., 2026](https://doi.org/10.1111/plb.70283) examine the evolution of anthocyanin biosynthesis and highlight unknowns and uncertainties that persist despite extensive research. This review emphasizes that revisiting established assumptions may reveal overlooked aspects of pathway evolution and regulation. Highlighting these knowledge gaps is crucial to improve our understanding of plant pigmentation and flavonoid diversity through future research.
 
 
 ### (113) Out of the blue: family-wide loss of anthocyanin biosynthesis in Cucurbitaceae ###
 > **Post:** Why are there no blue pumpkins? Anthocyanin biosynthesis genes are missing in the Cucurbitaceae thus explaining the lack of blue pigments #FlavonoidFriday https://doi.org/10.1111/tpj.71136 & https://shorturl.at/EBI2K
+
+<img alt="Out of the blue: family-wide loss of anthocyanin biosynthesis in Cucurbitaceae" src="https://cdn.bsky.app/img/feed_fullsize/plain/did:plc:bjzck6puj4zafmxm4it6yr6w/bafkreidhhyq4rcdodewl6wbw3oc5oskwsme73n7bugwr2i7b45mg3ws4vu" width="400">
 
 Anthocyanins are widespread plant pigments, but their biosynthesis is not universally conserved across flowering plants. [Choudhary et al., 2026](https://doi.org/10.1111/tpj.71136) searched for anthocyanin biosynthesis genes in Cucurbitaceae, a family that includes numerous crops like cucumber, melon, and pumpkin. A comparative analysis of 258 datasets representing 183 species across all 15 tribes revealed a systematic absence of key genes involved in anthocyanin and proanthocyanidin biosynthesis. In summary, these findings suggest that anthocyanin and proanthocyanidin biosynthesis pathways were lost early during cucurbit evolution, with carotenoids potentially taking over some pigmentation functions. This family-wide loss provides an excellent opportunity to investigate how biosynthesis pathways evolve and how plants achieve pigmentation through alternative metabolic routes.
 
